@@ -1,16 +1,16 @@
 var ML = "https://images.millerslab.com/image/600x600/new_web/products/"; // Miller's product photos
 var CONFIG = {
-version: "v1.32",
+version: "v1.33",
 showSetupChecklist: false,         // off since v1.8 launch
 logo: "/images/wyoming-nomad-photography-logo.png",           // transparent PNG; blank shows the text wordmark
 email: "wyomingnomad@outlook.com",
 phone: "307-272-0931",
-location: "Lovell, Wyoming",
+location: "338 Hampshire Avenue, Lovell, Wyoming 82431",
 bookingUrl: "https://calendly.com/chris-harrison-thegrindhousephoto/session", // calendar booking link
 orderPayUrl: "https://www.paypal.com/ncp/payment/YZHT3MZUFWE2E", // PayPal: customer enters the order total
 formEndpoint: "https://script.google.com/macros/s/AKfycbwifihxWLaaFM7C5c4u6r1140-Z6qcMqQjpH2Ge8FToAk9RzyE3f6c6JW0xEV7ahBaz/exec", // Google Apps Script web app (Wyoming Nomad Orders sheet)
 sportsSiteUrl: "https://thegrindhousephoto.com",
-socials: { instagram:"https://www.instagram.com/thegrindhousephoto", facebook:"https://www.facebook.com/TheGrindhousePhoto", tiktok:"https://www.tiktok.com/@thegrindhousephoto", youtube:"", pinterest:"" },
+socials: { instagram:"https://www.instagram.com/wyomingnomadphotography/", facebook:"https://www.facebook.com/WyomingNomadPhotography", tiktok:"https://www.tiktok.com/@wyomingnomadphotography", youtube:"", pinterest:"" },
 heroImage: "",                     // home hero is now the three-photo layout in the HTML
 aboutImage: "/images/chris-harrison-wyoming-portrait-photographer.webp",     // Chris business portrait
 minorPhotosCleared: true,          // written permission confirmed Oct 11, 2026; photos added in v1.9
