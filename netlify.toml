@@ -1,4 +1,4 @@
-# Wyoming Nomad Photography v1.30  (drag-and-drop deploy: this file must sit next to index.html)
+# Wyoming Nomad Photography v1.31  (drag-and-drop deploy: this file must sit next to index.html)
 [build]
   publish = "."
 
