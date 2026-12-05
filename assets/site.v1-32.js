@@ -1,6 +1,6 @@
 var ML = "https://images.millerslab.com/image/600x600/new_web/products/"; // Miller's product photos
 var CONFIG = {
-version: "v1.31",
+version: "v1.32",
 showSetupChecklist: false,         // off since v1.8 launch
 logo: "/images/wyoming-nomad-photography-logo.png",           // transparent PNG; blank shows the text wordmark
 email: "wyomingnomad@outlook.com",
