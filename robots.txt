@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /galleries/*.json$
+
+Sitemap: https://wyomingnomad.com/sitemap.xml
