@@ -2,4 +2,16 @@ User-agent: *
 Allow: /
 Disallow: /galleries/*.json$
 
+# Search and AI answer engines are welcome to read and cite this site.
+User-agent: Googlebot
+User-agent: Bingbot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: PerplexityBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: Applebot
+Allow: /
+Disallow: /galleries/*.json$
+
 Sitemap: https://wyomingnomad.com/sitemap.xml
